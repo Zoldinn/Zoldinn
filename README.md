@@ -1,7 +1,7 @@
 # Hello, I'm Léon
 
 Before joining 42, I was studying physics to understand how our universe works. I’m still interested in it, but I’m also looking into how computing works :) 
-Student at [42 Perpignan](https://42.fr/). 
+Student at [42 Perpignan](https://42perpignan.fr/). 
 
 ---
 
